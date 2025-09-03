@@ -1,5 +1,5 @@
 # AIProbe: Uncovering Systemic and Environment Errors in Autonomous Systems Using Differential Testing
-**Full paper:** ["Uncovering Systemic and Environment Errors in Autonomous Systems Using Differential Testing"](https://www.arxiv.org/abs/2507.03870), Rahil P. Mehta<sup>\*</sup>, Yashwanthi Anand<sup>\*</sup>, Manish Motwani and Sandhya Saisubramanian.
+**Full paper:** ["Uncovering Systemic and Environment Errors in Autonomous Systems Using Differential Testing"](https://www.arxiv.org/abs/2507.03870), Yashwanthi Anand<sup>\*</sup>, Rahil P. Mehta<sup>\*</sup>, Manish Motwani and Sandhya Saisubramanian.
 
 AIProbe is a black-box testing framework for identifying and attributing execution anomalies in autonomous agents. It systematically generates diverse environment-task configurations and uses a search-based oracle planner to determine whether the anomaly stems from the agent's model or the environment itself.
 
